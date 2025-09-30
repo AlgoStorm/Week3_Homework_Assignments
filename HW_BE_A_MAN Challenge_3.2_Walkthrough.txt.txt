@@ -1,0 +1,7 @@
+COMPLETE GIT MERGE REQUEST WALKTHROUGH
+1. Cd to correct directory
+2. git config --global user.name AlgoSword
+3. git init
+4. git add "file.txt" (this is an example file)
+5. Add all files that you want to push to your repo
+6. git status to check if files are uploaded
